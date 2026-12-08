@@ -1,6 +1,7 @@
 // #base does not work. #include does. But #include can cause crashes.
 // it doesn't work inside addons anyways, and must be installed manually.
 // thus, editing the manifest like the original ssmb mod does is the only working way without crashes and less headaches.
+// also, game has like 20k allowance for cached sounds. it already uses 19k. thus, replacing sounds and manually installing them, rather than adding more on top would ultimately be the safest option too.
 
 // MUSIC
 #include "custom/music/boomer.txt"
