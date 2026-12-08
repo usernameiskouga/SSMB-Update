@@ -1,0 +1,291 @@
+//Music is in the music folder
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//VOICES
+
+//------------------------------------------------------------------
+// Boomer Zombie
+//------------------------------------------------------------------
+
+// about to vomit warning
+"BoomerZombie.Warn"
+{
+	"channel"		"CHAN_VOICE"  
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_105dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_01.wav"
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_12.wav"
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_13.wav"
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_14.wav"
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_15.wav"
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_16.wav"
+		"wave"	"player/Boomer/voice/warn/$gender_boomer_Warning_17.wav"
+	}
+}
+
+// alert sound
+"BoomerZombie.Alert"
+{
+	"channel"		"CHAN_VOICE"  
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_95dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_04.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_05.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_07.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_10.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_11.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_12.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_13.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_14.wav"
+		"wave"	"player/Boomer/voice/alert/$gender_boomer_Alert_15.wav"
+	}
+}
+
+// random vocalizations
+"BoomerZombie.Voice"
+{
+	"channel"		"CHAN_VOICE"  // "CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_01.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_04.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_05.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_06.wav"
+		// "wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_11.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_12.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_14.wav"
+
+	}
+}
+
+// random emission as well
+"BoomerZombie.Groan"
+{
+	"channel"		"CHAN_VOICE"  // "CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_02.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_03.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_07.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_09.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_10.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_13.wav"
+		"wave"	"player/Boomer/voice/idle/$gender_boomer_Lurk_15.wav"
+
+	}
+}
+
+// on spawnBoomerZombie.Voice
+"BoomerZombie.Gurgle"
+{
+	"channel"		"CHAN_VOICE"  // "CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+
+	"wave"	"player/Boomer/voice/idle/indigestion_loop.wav"
+}
+
+
+// when boomer becomes ALERT 
+"BoomerZombie.Rage"
+{
+	"channel"		"CHAN_VOICE"  // "CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_90dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/attack/$gender_boomer_SpotPrey_05.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_boomer_SpotPrey_07.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_boomer_SpotPrey_09.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_boomer_SpotPrey_10.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_boomer_SpotPrey_11.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_boomer_SpotPrey_12.wav"
+	}
+}
+
+// while attacking
+"BoomerZombie.Attack"
+{
+	"channel"		"CHAN_VOICE"  // "CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/attack/$gender_Zombie10_Growl1.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_Zombie10_Growl2.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_Zombie10_Growl3.wav"
+		"wave"	"player/Boomer/voice/attack/$gender_Zombie10_Growl5.wav"
+	}
+}
+
+// in pain
+"BoomerZombie.Pain"
+{
+	"channel"		"CHAN_VOICE"  
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_Shoved_03.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_Shoved_04.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_Shoved_05.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_Shoved_06.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_Shoved_07.wav"
+		// "wave"	"player/Boomer/voice/pain/$gender_boomer_Shoved_08.wav"
+	}
+}
+
+"BoomerZombie.PainShort"
+{
+	"channel"		"CHAN_VOICE"  
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_02.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_03.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_04.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_05.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_06.wav"
+		"wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_07.wav"
+		// "wave"	"player/Boomer/voice/pain/$gender_boomer_PainShort_08.wav"
+	}
+}
+
+// exploding
+"BoomerZombie.Detonate"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_115dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/explode/Explo_Medium_09.wav"
+		"wave"	"player/Boomer/explode/Explo_Medium_10.wav"
+		"wave"	"player/Boomer/explode/Explo_Medium_14.wav"
+	}
+}
+
+
+"BoomerZombie.Fall"
+{
+	"channel"		"CHAN_BODY"  // "CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+
+	"wave"	"player/Boomer/fall/boomer_dive_01.wav"
+}
+
+// big BLAH sound when attacking
+"Vomit.Use"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_105dB"
+	"pitch"			"100, 105"
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_01.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_03.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_04.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_09.wav"
+		// "wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_10.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_11.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_Vomit_12.wav"
+	}
+}
+
+"Vomit.Cancel"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_90dB"
+	"pitch"			"100, 105"
+
+	"rndwave"
+	{
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_DisruptVomit_01.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_DisruptVomit_05.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_DisruptVomit_06.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_DisruptVomit_07.wav"
+		"wave"	"player/Boomer/voice/vomit/$gender_boomer_DisruptVomit_09.wav"
+	}
+}
+

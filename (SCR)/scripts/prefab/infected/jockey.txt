@@ -1,0 +1,287 @@
+//Music is in the music folder
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//VOICES
+
+// ----------------------------------------------------------
+// Jockey Zombie
+// ----------------------------------------------------------
+// random vocalizations
+"JockeyZombie.Voice"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/idle/jockey_lurk01.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk03.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk04.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk05.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk06.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk07.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk09.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk11.wav"
+
+	}
+}
+
+// growl, no target established
+"JockeyZombie.Growl"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"90, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/idle/jockey_lurk01.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk03.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk04.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk05.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk06.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk07.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk09.wav"
+		"wave"	"player/jockey/voice/idle/jockey_lurk11.wav"
+	}
+}
+
+
+// Kitty's been hurt
+"JockeyZombie.Pain"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/pain/jockey_Pain01.wav" 
+ 		"wave"	"player/jockey/voice/pain/jockey_Pain02.wav"
+		"wave"	"player/jockey/voice/pain/jockey_Pain03.wav"
+		"wave"	"player/jockey/voice/pain/jockey_Pain04.wav"
+		"wave"	"player/jockey/voice/pain/jockey_Pain05.wav"
+		"wave"	"player/jockey/voice/pain/jockey_Pain06.wav"
+		"wave"	"player/jockey/voice/pain/jockey_Pain07.wav"
+		"wave"	"player/jockey/voice/pain/jockey_Pain08.wav"
+
+	}
+}
+
+// Kitty's been hurt
+"JockeyZombie.PainShort"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+
+	"rndwave"
+	{
+
+		"wave"	"player/jockey/voice/pain/jockey_PainShort01.wav" 
+		"wave"	"player/jockey/voice/pain/jockey_PainShort02.wav" 
+		"wave"	"player/jockey/voice/pain/jockey_PainShort03.wav" 
+		"wave"	"player/jockey/voice/pain/jockey_PainShort04.wav" 
+		"wave"	"player/jockey/voice/pain/jockey_PainShort05.wav" 
+
+	}
+}
+
+
+
+// Jockey Death Sounds
+
+"JockeyZombie.Death"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/death/jockey_death01.wav"
+		"wave"	"player/jockey/voice/death/jockey_death02.wav"
+		"wave"	"player/jockey/voice/death/jockey_death03.wav"
+		"wave"	"player/jockey/voice/death/jockey_death04.wav"
+		"wave"	"player/jockey/voice/death/jockey_death05.wav"
+		"wave"	"player/jockey/voice/death/jockey_death06.wav"
+	}
+}
+
+// alert
+// let everyone know I'm here
+"JockeyZombie.Alert"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_95dB"
+
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+
+
+
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/alert/jockey_02.wav"
+		"wave"	"player/jockey/voice/alert/jockey_04.wav"
+	}
+}
+
+// warning
+// crouched and ready to pounce
+"JockeyZombie.Warn"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_105dB"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+	
+	"rndwave"
+	{
+
+		
+		// "wave"	"player/jockey/voice/warn/jockey_Warn_08.wav"
+		"wave"	"player/jockey/voice/warn/jockey_06.wav"
+		"wave"	"player/jockey/voice/warn/jockey_08.wav"
+
+	}
+}
+
+// recognize, sees prety
+"JockeyZombie.Recognize"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_105dB"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+	
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize02.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize06.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize07.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize08.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize09.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize10.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize11.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize12.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize13.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize15.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize16.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize17.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize18.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize19.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize20.wav"
+		"wave"	"player/jockey/voice/idle/Jockey_Recognize24.wav"
+
+	}
+}
+
+// will go in the game
+"JockeyZombie.Pounce"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+
+
+	"rndwave"
+	{
+		// "wave"	"player/jockey/voice/attack/jockey_AttackMix_01.wav"
+		"wave"	"player/jockey/voice/attack/jockey_loudattack01_wet.wav"
+	}
+}
+
+
+// do we need this?
+// "JockeyZombie.Pounce.Miss"
+// {
+	// "channel"		"CHAN_BODY"
+	// "volume"		"1"
+	// "soundlevel"	"SNDLVL_75dB"
+	// "pitch"			"95, 105"
+
+	// "rndwave"
+	// {
+
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_01.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_02.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_03.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_04.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_05.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_06.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_07.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_08.wav"
+	// "wave"	"player/jockey/voice/miss/jockey_PounceMiss_09.wav"
+	// }
+	
+// }
+// shredding victim during attack
+"JockeyZombie.Ride"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_95dB"
+	"pitch"			"95, 105"
+	
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/jockey/voice/attack/Jockey_AttackLoop01.wav"
+		"wave"	"player/jockey/voice/attack/Jockey_AttackLoop02.wav"
+		"wave"	"player/jockey/voice/attack/Jockey_AttackLoop03.wav"
+		"wave"	"player/jockey/voice/attack/Jockey_AttackLoop04.wav"
+	}
+	
+}

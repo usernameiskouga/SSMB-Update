@@ -1,0 +1,93 @@
+"Bat.ImpactHard" //when dropped
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_90dB"
+	"rndwave"
+	{
+		"wave"		")physics/wood/bat_impact1.wav"
+		"wave"		")physics/wood/bat_impact2.wav"
+	}
+}
+"Bat.Miss"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"rndwave"
+	{
+		"wave"		")weapons/bat/bat_swing_miss1.wav"
+		"wave"		")weapons/bat/bat_swing_miss2.wav"
+	}
+}
+
+"Bat.ImpactFlesh"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"volume"		"0.75,0.80"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/bat/melee_cricket_bat_01.wav"
+		"wave"		")weapons/bat/melee_cricket_bat_02.wav"
+		"wave"		")weapons/bat/melee_cricket_bat_03.wav"
+	}
+}
+
+"Bat.ImpactWorld"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/bat/bat_impact_world1.wav"
+		"wave"		")weapons/bat/bat_impact_world2.wav"
+	}
+}
+
+"Bat.Break"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/pan/pan_break.wav"
+}
+
+"Bat.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Bat.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Bat.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Bat.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Bat.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/bat/bat_deploy_1.wav"
+}

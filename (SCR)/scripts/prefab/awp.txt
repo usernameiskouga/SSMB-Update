@@ -1,0 +1,52 @@
+
+"Weapon_AWP.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/awp/gunfire/awp1.wav"
+}
+
+"Weapon_AWP.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/awp/gunfire/awp1_incendiary.wav"
+}
+
+"Weapon_AWP.Clipin"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/awp/gunother/awp_clipin.wav"
+}
+
+"Weapon_AWP.Clipout"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/awp/gunother/awp_clipout.wav"
+}
+
+"Weapon_AWP.Bolt"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/awp/gunother/awp_bolt.wav"
+}
+
+"Weapon_AWP.Deploy"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/awp/gunother/awp_deploy.wav"
+}
+
+"Weapon_AWP.BoltForward"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/awp/gunother/awp_bolt_forward.wav"
+}

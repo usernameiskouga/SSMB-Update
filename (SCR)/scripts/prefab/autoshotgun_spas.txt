@@ -1,0 +1,60 @@
+
+"AutoShotgun_Spas.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/auto_shotgun_spas/gunfire/shotgun_fire_1.wav"
+}
+
+"AutoShotgun_Spas.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/auto_shotgun_spas/gunfire/shotgun_fire_1_incendiary.wav"
+}
+
+"AutoShotgun_Spas.Pump"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.62,0.78"
+	"wave"		"weapons/auto_shotgun_spas/gunother/autoshotgun_pump_1.wav"
+}
+
+
+"AutoShotgun_Spas.BoltBack"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/auto_shotgun_spas/gunother/autoshotgun_boltback.wav"
+}
+
+"AutoShotgun_Spas.BoltForward"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/auto_shotgun_spas/gunother/autoshotgun_boltforward.wav"
+}
+
+"AutoShotgunSpas.Deploy"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/auto_shotgun_spas/gunother/autoshotgun_deploy_1.wav"
+}
+
+"AutoShotgun_Spas.LoadShell"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.60"
+	"pitch"		"90,105"
+	"rndwave"
+	{
+		"wave"		"weapons/auto_shotgun_spas/gunother/auto_shotgun_load_shell_2.wav"
+		"wave"		"weapons/auto_shotgun_spas/gunother/auto_shotgun_load_shell_4.wav"
+	}
+}

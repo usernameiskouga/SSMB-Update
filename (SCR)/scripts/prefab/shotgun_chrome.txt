@@ -1,0 +1,46 @@
+
+"Shotgun_Chrome.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/shotgun_chrome/gunfire/shotgun_fire_1.wav"
+}
+
+"Shotgun_Chrome.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/shotgun_chrome/gunfire/shotgun_fire_1_incendiary.wav"
+}
+
+
+"Shotgun_Chrome.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.82,0.85"
+	"wave"		")weapons/shotgun_chrome/gunother/shotgun_deploy_1.wav"
+}
+
+"Shotgun_Chrome.LoadShell"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.67,0.80"
+	"pitch"		"90,105"
+	"rndwave"
+	{
+		"wave"		"weapons/shotgun_chrome/gunother/shotgun_load_shell_2.wav"
+		"wave"		"weapons/shotgun_chrome/gunother/shotgun_load_shell_4.wav"
+	}
+}
+
+"Shotgun_Chrome.Pump"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.62,0.78"
+	"wave"		"weapons/shotgun_chrome/gunother/shotgun_pump_1.wav"
+}

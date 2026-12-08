@@ -1,0 +1,83 @@
+
+"Tonfa.Miss"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"rndwave"
+	{
+		"wave"		")weapons/tonfa/tonfa_swing_miss1.wav"
+		"wave"		")weapons/tonfa/tonfa_swing_miss2.wav"
+	}
+}
+
+"Tonfa.ImpactFlesh"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"volume"		"0.75,0.80"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/tonfa/melee_tonfa_01.wav"
+		"wave"		")weapons/tonfa/melee_tonfa_02.wav"
+	}
+}
+
+"Tonfa.ImpactWorld"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/tonfa/tonfa_impact_world1.wav"
+		"wave"		")weapons/tonfa/tonfa_impact_world2.wav"
+	}
+}
+
+"Tonfa.Break"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/pan/pan_break.wav"
+}
+
+"Tonfa.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Tonfa.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Tonfa.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Tonfa.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Tonfa.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/tonfa/tonfa_deploy_1.wav"
+}

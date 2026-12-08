@@ -11,3 +11,4 @@
 #base "custom/npc/Soldiers_Parish_Rescue7.txt"
 #base "custom/npc/Virgil.txt"
 #base "custom/npc/Whitaker.txt"
+#base "custom/npc/default.txt"

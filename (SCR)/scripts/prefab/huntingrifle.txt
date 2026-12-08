@@ -1,0 +1,107 @@
+
+"HuntingRifle.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandextend.wav"
+}
+
+"HuntingRifle.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandretract.wav"
+}
+
+"HuntingRifle.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandextend.wav"
+}
+
+"HuntingRifle.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandretract.wav"
+}
+
+"HuntingRifle.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/hunting_rifle/gunother/hunting_rifle_deploy_1.wav"
+}
+
+"HuntingRifle.ClipIn"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_clipin.wav"
+}
+
+"HuntingRifle.ClipOut"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_clipout.wav"
+}
+
+"HuntingRifle.ClipLocked"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_cliplocked.wav"
+}
+
+"HuntingRifle.Boltback"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_boltback.wav"
+}
+
+"HuntingRifle.BoltForward"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_boltforward.wav"
+}
+
+"HuntingRifle.PushButton"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_push_button_1.wav"
+}
+
+"HuntingRifle.Zoom"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.75"
+	"wave"		"weapons/hunting_rifle/gunother/hunting_rifle_zoom.wav"
+}
+
+"HuntingRifle.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/hunting_rifle/gunfire/hunting_rifle_fire_1.wav"
+}
+
+"HuntingRifle.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/hunting_rifle/gunfire/hunting_rifle_fire_1_Incendiary.wav"
+}

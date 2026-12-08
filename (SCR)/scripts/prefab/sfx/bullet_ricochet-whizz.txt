@@ -1,0 +1,30 @@
+"Bullets.DefaultNearmiss"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_96dB"
+	"rndwave"
+	{
+		"wave"		">weapons/fx/nearmiss/bulletLtoR08.wav"
+		"wave"		">weapons/fx/nearmiss/bulletLtoR10.wav"
+		"wave"		">weapons/fx/nearmiss/bulletLtoR11.wav"
+		"wave"		">weapons/fx/nearmiss/bulletLtoR13.wav"
+		"wave"		">weapons/fx/nearmiss/bulletLtoR14.wav"
+	}
+}
+
+"FX_RicochetSound.Ricochet"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_96dB"
+	"volume"		"0.70"
+	"rndwave"
+	{
+		"wave"		"weapons/fx/rics/ric1.wav"
+		"wave"		"weapons/fx/rics/ric3.wav"
+		"wave"		"weapons/fx/rics/ric4.wav"
+		"wave"		"weapons/fx/rics/ric6.wav"
+		"wave"		"weapons/fx/rics/ric7.wav"
+		"wave"		"weapons/fx/rics/ric8.wav"
+		"wave"		"weapons/fx/rics/ric9.wav"
+	}
+}

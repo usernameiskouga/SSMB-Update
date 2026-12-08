@@ -1,0 +1,56 @@
+"Crowbar.ImpactHard" //When dropped
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"0.6,0.9"
+	"soundlevel"		"SNDLVL_90dB"
+	"pitch"			"90,120"
+
+	"rndwave"
+	{
+		"wave"		"physics/metal/crowbar_impact1.wav"
+		"wave"		"physics/metal/crowbar_impact2.wav"
+	}
+}
+
+"Crowbar.Miss"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"rndwave"
+	{
+		"wave"		")weapons/crowbar/crowbar_swing_miss1.wav"
+		"wave"		")weapons/crowbar/crowbar_swing_miss2.wav"
+	}
+}
+
+"Crowbar.ImpactFlesh"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"volume"		"0.75,0.80"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/crowbar/crowbar_impact_flesh1.wav"
+		"wave"		")weapons/crowbar/crowbar_impact_flesh2.wav"
+	}
+}
+
+"Crowbar.ImpactWorld"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"rndwave"
+	{
+		"wave"		")weapons/crowbar/crowbar_impact_world1.wav"
+		"wave"		")weapons/crowbar/crowbar_impact_world2.wav"
+	}
+}
+
+"Crowbar.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/crowbar/crowbar_deploy_1.wav"
+}

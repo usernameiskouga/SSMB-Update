@@ -1,0 +1,98 @@
+
+"SMG_Silenced.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/pistol/gunother/pistol_helpinghandextend.wav"
+}
+
+"SMG_Silenced.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/pistol/gunother/pistol_helpinghandretract.wav"
+}
+
+"SMG_Silenced.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/pistol/gunother/pistol_helpinghandextend.wav"
+}
+
+"SMG_Silenced.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/pistol/gunother/pistol_helpinghandretract.wav"
+}
+
+"SMG_Silenced.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/smg_silenced/gunother/smg_silenced_deploy_1.wav"
+}
+
+"SMG_Silenced.ClipIn"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/smg_silenced/gunother/smg_clip_in_1.wav"
+}
+
+"SMG_Silenced.ClipOut"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/smg_silenced/gunother/smg_clip_out_1.wav"
+}
+
+"SMG_Silenced.ClipLocked"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/smg_silenced/gunother/smg_clip_locked_1.wav"
+}
+
+"SMG_Silenced.SlideBack"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/smg_silenced/gunother/smg_slideback_1.wav"
+}
+
+"SMG_Silenced.SlideForward"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/smg_silenced/gunother/smg_slideforward_1.wav"
+}
+
+"SMG_Silenced.FullAutoButton"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/smg_silenced/gunother/smg_fullautobutton_1.wav"
+}
+
+"SMG_Silenced.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/SMG_silenced/gunfire/smg_fire_1.wav"
+}
+
+"SMG_Silenced.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/SMG_silenced/gunfire/smg_fire_1_incendiary.wav"
+}
