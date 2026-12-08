@@ -13,3 +13,10 @@
 #base "custom/music/tank.txt"
 #base "custom/music/witch.txt"
 #base "custom/music/default.txt"
+
+#base "custom/music/Fairgounds.txt"
+#base "custom/music/LargeAreaRevealed.txt"
+#base "custom/music/MobRules.txt"
+#base "custom/music/Parish_Tractor.txt"
+#base "custom/music/SkinOnOurTeeth.txt"
+#base "custom/music/Zombiechoir.txt"
