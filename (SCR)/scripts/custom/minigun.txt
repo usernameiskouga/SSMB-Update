@@ -1,0 +1,21 @@
+
+"Minigun.SpinUp"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_94dB"
+	"wave"		")weapons/minigun/gunother/minigun_wind_up.wav"
+}
+
+"Minigun.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_94dB"
+	"wave"		")weapons/minigun/gunfire/minigun_fire.wav"
+}
+
+"Minigun.SpinDown"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_94dB"
+	"wave"		")weapons/minigun/gunother/minigun_wind_down.wav"
+}

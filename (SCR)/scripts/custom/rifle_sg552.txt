@@ -1,0 +1,52 @@
+
+"Weapon_SG552.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/sg552/gunother/sg552_deploy.wav"
+}
+
+"Weapon_SG552.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/sg552/gunfire/sg552-1.wav"
+}
+
+"Weapon_SG552.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/sg552/gunfire/sg552-1_incendiary.wav"
+}
+
+"Weapon_SG552.Clipout"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/sg552/gunother/sg552_clipout.wav"
+}
+
+"Weapon_SG552.Clipin"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/sg552/gunother/sg552_clipin.wav"
+}
+
+"Weapon_SG552.BoltpullBack"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/sg552/gunother/sg552_boltpull.wav"
+}
+
+"Weapon_SG552.BoltpullForward"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/sg552/gunother/sg552_boltpullforward.wav"
+}

@@ -1,0 +1,39 @@
+
+"CedaJar.Explode"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_85dB"
+	"wave"		")weapons/ceda_jar/ceda_jar_explode.wav"
+}
+
+"CedaJar.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"CedaJar.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"CedaJar.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"CedaJar.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}

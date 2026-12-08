@@ -1,0 +1,355 @@
+//Music is in the music folder
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//VOICES
+
+// ----------------------------------------------------------
+// Hunter Zombie
+// ----------------------------------------------------------
+// random vocalizations
+"HunterZombie.Voice"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_01.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_04.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_05.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_06.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_07.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_08.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_09.wav"
+	}
+}
+
+// growl, no target established
+"HunterZombie.Growl"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"90, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_01.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_04.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_05.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_06.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_07.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_08.wav"
+		"wave"	"player/hunter/voice/idle/Hunter_Stalk_09.wav"
+	}
+}
+
+
+// Kitty's been hurt
+"HunterZombie.Pain"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/pain/Hunter_Pain_05.wav" 
+ 		"wave"	"player/hunter/voice/pain/Hunter_Pain_08.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_Pain_09.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_Pain_12.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_Pain_13.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_Pain_14.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_Pain_15.wav"
+	}
+}
+
+// Kitty's been hurt
+"HunterZombie.PainShort"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_01.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_03.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_05.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_09.wav"
+ 		"wave"	"player/hunter/voice/pain/Hunter_PainShort_10.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_11.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_12.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_13.wav"
+		"wave"	"player/hunter/voice/pain/Hunter_PainShort_14.wav"
+
+	}
+}
+
+// lunging, not pouncing but lunging
+"HunterZombie.Lunge"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_01.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_02.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_04.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_05.wav"
+	}
+}
+
+// landing a lunge but not a pounce
+"HunterZombie.LungeLand"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_06.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_07.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_09.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_10.wav"
+	}
+}
+
+// Hunter Death Sounds
+"HunterZombie.Death"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+ 	"soundlevel"	"SNDLVL_95dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/death/Hunter_Death_02.wav"
+		"wave"	"player/hunter/voice/death/Hunter_Death_04.wav"
+		"wave"	"player/hunter/voice/death/Hunter_Death_06.wav"
+		"wave"	"player/hunter/voice/death/Hunter_Death_07.wav"
+		"wave"	"player/hunter/voice/death/Hunter_Death_08.wav"
+	}
+}
+
+// alert
+// let everyone know I'm here
+"HunterZombie.Alert"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_95dB"
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+
+
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/alert/Hunter_Alert_01.wav"
+		"wave"	"player/hunter/voice/alert/Hunter_Alert_02.wav"
+		"wave"	"player/hunter/voice/alert/Hunter_Alert_03.wav"
+		"wave"	"player/hunter/voice/alert/Hunter_Alert_04.wav"
+		"wave"	"player/hunter/voice/alert/Hunter_Alert_05.wav"
+	}
+}
+
+// warning
+// crouched and ready to pounce
+"HunterZombie.Warn"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_105dB"
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+	
+	"rndwave"
+	{
+
+		
+		// "wave"	"player/hunter/voice/warn/Hunter_Warn_08.wav"
+		"wave"	"player/hunter/voice/warn/Hunter_Warn_10.wav"
+		"wave"	"player/hunter/voice/warn/Hunter_Warn_14.wav"
+		"wave"	"player/hunter/voice/warn/Hunter_Warn_16.wav"
+		"wave"	"player/hunter/voice/warn/Hunter_Warn_17.wav"
+		"wave"	"player/hunter/voice/warn/Hunter_Warn_18.wav"
+	}
+}
+
+
+// attempting to pounce
+"HunterZombie.Pounce"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Critical"
+	}
+
+	"rndwave"
+	{
+		// "wave"	"player/hunter/voice/attack/Hunter_AttackMix_01.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_AttackMix_01.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_AttackMix_02.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_AttackMix_03.wav"
+	}
+}
+
+
+// should be used
+"HunterZombie.Pounce.FlyLoop"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_70dB"
+	"pitch"			"95, 105"
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_10.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_11.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Pounce_06.wav"
+	}
+}
+
+// missed on the pounce
+"HunterZombie.Pounce.Miss"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+	"rndwave"
+	{
+
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_01.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_02.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_03.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_04.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_05.wav"
+	// "wave"	"player/hunter/voice/miss/Hunter_PounceMiss_06.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_07.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_08.wav"
+	"wave"	"player/hunter/voice/miss/Hunter_PounceMiss_09.wav"
+	}
+	
+}
+// shredding victim during attack
+"HunterZombie.Pounce.shred"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+	"rndwave"
+	{
+
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_01.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_02.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_03.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_04.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_05.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_06.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_07.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_08.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_09.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_10.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_11.wav"
+		"wave"	"player/hunter/voice/attack/Hunter_Shred_12.wav"
+	}
+	
+}
+
+// the pounce has been canceled
+"HunterZombie.Pounce.Cancel"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95, 105"
+
+	"rndwave"
+	{
+		"wave"	"player/hunter/voice/miss/Hunter_PounceCancel_01.wav"
+		"wave"	"player/hunter/voice/miss/Hunter_PounceCancel_02.wav"
+		"wave"	"player/hunter/voice/miss/Hunter_PounceCancel_03.wav"
+		"wave"	"player/hunter/voice/miss/Hunter_PounceCancel_04.wav"
+	}
+}
+
+
+
+// pounce hit a survivor
+"HunterZombie.Pounce.Hit"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_70dB"
+	"pitch"			"100"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"wave"	"player/hunter/hit/tackled_1.wav"
+}

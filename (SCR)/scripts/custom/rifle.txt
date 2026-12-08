@@ -1,0 +1,108 @@
+
+"Rifle.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandextend.wav"
+}
+
+"Rifle.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandretract.wav"
+}
+
+"Rifle.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandextend.wav"
+}
+
+"Rifle.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandretract.wav"
+}
+
+"Rifle.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/rifle/gunother/rifle_deploy_1.wav"
+}
+
+"Rifle.ClipIn"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle/gunother/rifle_clip_in_1.wav"
+}
+
+"Rifle.ClipOut"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle/gunother/rifle_clip_out_1.wav"
+}
+
+"Rifle.ClipLocked"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle/gunother/rifle_clip_locked_1.wav"
+}
+
+"Rifle.SlideBack"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle/gunother/rifle_slideback_1.wav"
+}
+
+"Rifle.SlideForward"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.60"
+	"wave"		")weapons/rifle/gunother/rifle_slideforward_1.wav"
+}
+
+"Rifle.PushButton"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"pitch"		"90,110"
+	"wave"		")weapons/rifle/gunother/rifle_ready_1.wav"
+}
+
+"Rifle.FullAutoButton"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle/gunother/rifle_fullautobutton_1.wav"
+}
+
+"Rifle.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/rifle/gunfire/rifle_fire_1.wav"
+}
+
+"Rifle.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"wave"		")weapons/rifle/gunfire/rifle_fire_1_incendiary.wav"
+}

@@ -1,0 +1,93 @@
+
+"AK47.Fire"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"volume"		"0.70"
+	"wave"		")weapons/rifle_ak47/gunfire/rifle_fire_1.wav"
+}
+
+"AK47.FireIncendiary"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"			"97,103"
+	"volume"		"0.70"
+	"wave"		")weapons/rifle_ak47/gunfire/rifle_fire_1_incendiary.wav"
+}
+
+"AK47.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/rifle_ak47/gunother/rifle_deploy_1.wav"
+}
+
+"AK47.ClipOut"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle_ak47/gunother/rifle_clip_out_1.wav"
+}
+
+"AK47.ClipIn"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle_ak47/gunother/rifle_clip_in_1.wav"
+}
+
+"AK47.ClipLocked"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle_ak47/gunother/rifle_clip_locked_1.wav"
+}
+
+"AK47.SlideBack"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle_ak47/gunother/rifle_slideback.wav"
+}
+
+"AK47.SlideForward"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/rifle_ak47/gunother/rifle_slideforward.wav"
+}
+
+"Ak47.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandextend.wav"
+}
+
+"Ak47.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandretract.wav"
+}
+
+"Ak47.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandextend.wav"
+}
+
+"Ak47.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		")weapons/rifle/gunother/rifle_helpinghandretract.wav"
+}

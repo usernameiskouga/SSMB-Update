@@ -1,0 +1,57 @@
+
+"GolfClub.ImpactHard" //when dropped
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_90dB"
+	"rndwave"
+	{
+		"wave"		")physics/metal/golfclub_impact1.wav"
+		"wave"		")physics/metal/golfclub_impact2.wav"
+		"wave"		")physics/metal/golfclub_impact3.wav"
+		"wave"		")physics/metal/golfclub_impact4.wav"
+	}
+}
+
+"GolfClub.Miss"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"rndwave"
+	{
+		"wave"		")weapons/golf_club/wpn_golf_club_swing_miss1.wav"
+		"wave"		")weapons/golf_club/wpn_golf_club_swing_miss2.wav"
+	}
+}
+
+"GolfClub.ImpactFlesh"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"volume"		"1.0"
+	"pitch"			"98, 102"
+	"rndwave"
+	{
+		"wave"		")weapons/golf_club/wpn_golf_club_melee_01.wav"
+		"wave"		")weapons/golf_club/wpn_golf_club_melee_02.wav"
+	}
+}
+
+"GolfClub.ImpactWorld"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/golf_club/wpn_golf_club_impact_world1.wav"
+		"wave"		")weapons/golf_club/wpn_golf_club_impact_world2.wav"
+	}
+}
+
+"GolfClub.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/golf_club/golf_club_deploy_1.wav"
+}

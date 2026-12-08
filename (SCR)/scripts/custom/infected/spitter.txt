@@ -1,0 +1,305 @@
+//Music is in the music folder
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//VOICES
+
+//------------------------------------------------------------------
+// Spitter Zombie
+//------------------------------------------------------------------
+// called by CTerrorPlayer::OnVoiceTransmit
+"SpitterZombie.Voice"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_01.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_02.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_03.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_04.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_05.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_07.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_08.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_09.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_10.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_11.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_12.wav"
+		//"wave"	"player/spitter/voice/idle/Spitter_Lurk_13.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_14.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_15.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_16.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_17.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_18.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_19.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_Lurk_20.wav"
+	}
+}
+
+// // Random playback of idle sounds
+// "SpitterZombie.Idle"
+// {
+	// "channel"		"CHAN_VOICE"
+	// "volume"		"1"
+	// "soundlevel"	"SNDLVL_85dB"
+	// "pitch"			"95, 105"
+
+
+	// "rndwave"
+	// {
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_01.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_02.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_03.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_04.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_05.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_07.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_08.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_09.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_10.wav"
+		// "wave"	"player/spitter/voice/idle/Spitter_Lurk_11.wav"
+
+	// }
+// }
+
+// // Played when attacking
+// "SpitterZombie.Attack"
+// {
+	// "channel"		"CHAN_VOICE"
+	// "volume"		"1"
+	// "soundlevel"	"SNDLVL_110dB"
+	// "pitch"			"95, 105"
+
+	//"GameData"
+	//{
+	//	"Priority"	"Interesting"
+	//}
+
+	// "rndwave"
+	// {
+		// "wave"	"player/spitter/voice/attack/Spitter_Attack_01.wav"
+		// "wave"	"player/spitter/voice/attack/Spitter_Attack_02.wav"
+
+	// }
+// }
+
+// In pain
+"SpitterZombie.Pain"
+{
+	"channel"		"CHAN_VOICE"  
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/pain/Spitter_Pain_01.wav"	
+		"wave"	"player/spitter/voice/pain/Spitter_Pain_02.wav"		
+		"wave"	"player/spitter/voice/pain/Spitter_Pain_03.wav"
+
+	}
+}
+"SpitterZombie.PainShort"
+{
+	"channel"		"CHAN_VOICE"  
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/pain/Spitter_PainShort_01.wav"
+		"wave"	"player/spitter/voice/pain/Spitter_PainShort_02.wav"	
+		"wave"	"player/spitter/voice/pain/Spitter_PainShort_03.wav"
+
+	}
+}
+
+// spotting a target
+"SpitterZombie.Recognize"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_90dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/idle/Spitter_SpotPrey_01.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_SpotPrey_02.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_SpotPrey_03.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_SpotPrey_04.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_SpotPrey_05.wav"
+		"wave"	"player/spitter/voice/idle/Spitter_SpotPrey_06.wav"
+    }
+}
+
+// alert is sounded when spawned
+"SpitterZombie.Alert"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_95dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/alert/Spitter_Alert_01.wav"
+		"wave"	"player/spitter/voice/alert/Spitter_Alert_02.wav"
+
+	}
+}
+
+// // Warning just before attacking
+// "SpitterZombie.Warn"
+// {
+	// "channel"		"CHAN_VOICE"
+	// "volume"		"1"
+	// "soundlevel"	"SNDLVL_105dB"
+	// "pitch"			"95, 105"
+
+	//"GameData"
+	//{
+	//	"Priority"	"Interesting"
+	//}
+
+	// "rndwave"
+	// {
+		// //"wave"	"player/spitter/voice/warn/Spitter_Warn_01.wav"
+		// //"wave"	"player/spitter/voice/warn/Spitter_Warn_02.wav"
+		// //"wave"	"player/spitter/voice/warn/Spitter_Warn_03.wav"
+
+	// }
+// }
+
+// Death
+"SpitterZombie.Death"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_95dB"
+	"pitch"			"PITCH_NORM"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/die/Spitter_Death_01.wav"
+		"wave"	"player/spitter/voice/die/Spitter_Death_02.wav"
+
+	}
+}
+// //Death explode
+// "SpitterZombie.Explode"
+// {
+	// "channel"		"CHAN_STATIC"
+	// "volume"		"1"
+	// "soundlevel"	"SNDLVL_115dB"
+	// "pitch"			"PITCH_NORM"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	// "rndwave"
+	// {
+		// "wave" "common/null.wav"
+		// //"wave"	"player/spitter/Death/Spitter_explode_01.wav"
+		// //"wave"	"player/spitter/Death/Spitter_explode_02.wav"
+
+	// }
+// }
+
+// 
+"SpitterZombie.Spit"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_125dB"
+	"pitch"			"95, 105"
+
+	"GameData"
+	{
+		"Priority"	"Interesting"
+	}
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/voice/warn/Spitter_Spit_01.wav"
+		"wave"	"player/spitter/voice/warn/Spitter_Spit_02.wav"
+
+	}
+}
+
+"SpitProjectile.Bounce"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_85dB"
+	"pitch"			"95, 105"
+
+	"rndwave"
+	{
+		"wave"	"player/spitter/spitter_miss_01.wav"
+	}
+}
+
+"SpitterZombie.Acid"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.75"
+	"soundlevel"  	"SNDLVL_85dB"
+	"pitch"			"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"			"player/spitter/swarm/Spitter_Acid_loop_01.wav"
+		"wave"			"player/spitter/swarm/Spitter_Acid_loop_02.wav"
+
+	}
+}
+
+"SpitterZombie.Acid.fadeout"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"  	"SNDLVL_130dB"
+	"pitch"			"PITCH_NORM"
+
+	"rndwave"
+	{
+
+		"wave"			"player/spitter/swarm/Spitter_acid_fadeout.wav"
+		"wave"			"player/spitter/swarm/Spitter_acid_fadeout2.wav"
+	}
+}

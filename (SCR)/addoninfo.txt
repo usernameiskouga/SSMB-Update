@@ -1,0 +1,16 @@
+"AddonInfo"
+{
+	"addonSteamAppID"					"550"
+	"addonTitle"								"SoundScript Conflict Resolver Base"
+	"addonVersion"							"0.0"
+	"addonAuthor"							"MrFunreal & usernameiskouga"
+	"addonAuthorSteamID"				""
+	"addonURL0"								""
+	
+	"addonContent_Script"              "1"
+	
+	"addonDescription"                 "Provides a flexible modular framework for sound scripts, inspired by XDReanimations_Base & Menu Framework (Dev Preview).
+	Now modders dont need to navigate the entire sound script file just for their specific edits, and users wont have to worry about having to pick and choose
+	betweeen sound edits that they like."
+
+}

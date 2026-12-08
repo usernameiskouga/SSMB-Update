@@ -1,0 +1,87 @@
+// ALL OF THESE DO NOT EXIST VANILLA
+// THIS IS MERELY A WAY OF ADDING THE RIOTSHIELD TO MY SCRIPT BECAUSE MANY PEOPLE WANT IT AND MAY LIKE TO HAVE CUSTOM SOUNDS!
+// DEFAULT RIOTSHIELD USES TONFA SOUNDS, SO DOES THIS SCRIPT. BUT EDITING THIS SCRIPT AND USING THESE SOUND SCRIPT NAMES IN A -
+// SEQUENCE ALLOWS YOU TO IMMEDIATELY USE CUSTOM SOUNDS.
+
+"Riotshield.Miss"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"rndwave"
+	{
+		"wave"		")weapons/tonfa/tonfa_swing_miss1.wav"
+		"wave"		")weapons/tonfa/tonfa_swing_miss2.wav"
+	}
+}
+
+"Riotshield.ImpactFlesh"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"volume"		"0.75,0.80"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/tonfa/melee_tonfa_01.wav"
+		"wave"		")weapons/tonfa/melee_tonfa_02.wav"
+	}
+}
+
+"Riotshield.ImpactWorld"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_TALKING"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/tonfa/tonfa_impact_world1.wav"
+		"wave"		")weapons/tonfa/tonfa_impact_world2.wav"
+	}
+}
+
+"Riotshield.Break"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/pan/pan_break.wav"
+}
+
+"Riotshield.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Riotshield.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Riotshield.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Riotshield.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Riotshield.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/tonfa/tonfa_deploy_1.wav"
+}

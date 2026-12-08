@@ -1,0 +1,58 @@
+
+"Shovel.ImpactHard" //when dropped
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_90dB"
+	"rndwave"
+	{
+		"wave"		")physics/wood/shovel_impact1.wav"
+		"wave"		")physics/wood/shovel_impact2.wav"
+		"wave"		")physics/wood/shovel_impact3.wav"
+		"wave"		")physics/wood/shovel_impact4.wav"
+	}
+}
+"Shovel.Miss"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/shovel/shovel_swing_miss1.wav"
+		"wave"		")weapons/shovel/shovel_swing_miss2.wav"
+	}
+}
+
+"Shovel.ImpactFlesh"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/shovel/shovel_impact_flesh1.wav"
+		"wave"		")weapons/shovel/shovel_impact_flesh2.wav"
+		"wave"		")weapons/shovel/shovel_impact_flesh3.wav"
+		"wave"		")weapons/shovel/shovel_impact_flesh4.wav"
+	}
+}
+
+"Shovel.ImpactWorld"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"		"SNDLVL_NORM"
+	"pitch"		"95,105"
+	"rndwave"
+	{
+		"wave"		")weapons/shovel/shovel_impact_world1.wav"
+		"wave"		")weapons/shovel/shovel_impact_world2.wav"
+	}
+}
+
+"Shovel.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.80,0.77"
+	"wave"		")weapons/shovel/shovel_deploy_1.wav"
+}

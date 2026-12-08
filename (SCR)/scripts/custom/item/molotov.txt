@@ -1,0 +1,95 @@
+
+"Molotov.Throw"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"pitch"		"95,105"
+	"wave"		"weapons/molotov/fire_ignite_2.wav"
+}
+
+"Molotov.Loop"
+{
+	"channel"		"CHAN_BODY"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/molotov/fire_loop_1.wav"
+}
+
+"Molotov.IdleLoop"
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		")weapons/molotov/fire_idle_loop_1.wav"
+}
+
+"Inferno.Start"
+{
+	"channel"        "CHAN_WEAPON"
+	"soundlevel"        "SNDLVL_90dB"
+	"wave"        ")weapons/molotov/molotov_detonate_3.wav"
+}
+
+"Inferno.StartSweeten"
+{
+	"channel"        "CHAN_STATIC"
+	"soundlevel"        "SNDLVL_95dB"
+	"wave"        ")weapons/molotov/molotov_detonate_swt_01.wav"
+}
+
+"Inferno.FadeOut"
+{
+	"channel"		"CHAN_AUTO"
+	"soundlevel"		"SNDLVL_95dB"
+	"volume"		"0.30"
+	"wave"		"weapons/molotov/fire_loop_fadeout_01.wav"
+}
+// Inferno might be changed by something, but is uses molotov sounds. 
+"Inferno.Loop"
+{
+	"channel"		"CHAN_BODY"
+	"soundlevel"		"SNDLVL_NORM"
+	"wave"		"weapons/molotov/fire_loop_1.wav"
+}
+
+"Inferno.Fire.Ignite"
+{
+	"channel"		"CHAN_AUTO"
+	"soundlevel"		"SNDLVL_85dB"
+	"rndwave"
+	{
+		"wave"		"weapons/molotov/fire_ignite_1.wav"
+		"wave"		"weapons/molotov/fire_ignite_4.wav"
+		"wave"		"weapons/molotov/fire_ignite_5.wav"
+	}
+}
+
+"Molotov.HelpingHandExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Molotov.HelpingHandRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
+
+"Molotov.ItemPickupExtend"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.50"
+	"wave"		"weapons/molotov/molotov_helpinghandextend.wav"
+}
+
+"Molotov.ItemPickupRetract"
+{
+	"channel"		"CHAN_ITEM"
+	"soundlevel"		"SNDLVL_NORM"
+	"volume"		"0.20"
+	"wave"		"weapons/molotov/molotov_helpinghandretract.wav"
+}
