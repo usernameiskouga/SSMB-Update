@@ -1,0 +1,26 @@
+////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Da Flare Gun
+////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+"Flaregun.Fire"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"pitch"			"PITCH_NORM"
+	"rndwave"
+	{
+		"wave"			")weapons/flaregun/gunfire/flaregun_fire_1.wav"
+		"wave"			")weapons/flaregun/gunfire/flaregun_fire_2.wav"
+	}	
+}
+
+"Flaregun.Detonate"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"pitch"			"PITCH_NORM"
+	"wave"			")weapons/flaregun/gunfire/flaregun_explode_1.wav"
+}
+
