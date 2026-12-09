@@ -1,0 +1,26 @@
+How to install SoundScript Manifest Base:
+
+1.	Go to where the left4dead2.exe is.
+2.	Open the left4dead2 folder and the gameinfo.txt within.
+3.	Look for "Game update".
+4.	Above it, add: Game	!Custom_Sounds/!SoundScripts_Base
+5.	save the gameinfo.txt.
+6.	Make a shortcut to this gameinfo, cut the shortcut out of the folder into your clipboard, to paste in a moment.
+7.	Go back to where the left4dead 2 exe is, make a new fodler called !Custom_Sounds.
+8.	Inside !Custom_Sounds, paste the shortcut of gameinfo.txt.
+9.	Inside !Custom_Sounds, create a new folder called !SoundScripts_Base.
+10.	Inside !SoundScripts_Base, paste the "scripts" folder and the pak01_dir.vpk of the VPK you found this readme in.
+
+Following these steps *carefully*, you have sucessfully intalled the SoundScript Manifest Base.
+
+You may now install sound mods, as more separate folders per-mod inside of !Custom_Sounds. 
+Which requires adding each of those folders into the gameinfo.txt, ABOVE the "Game	!Custom_Sounds/!SoundScripts_Base" line.
+
+You could also just unpack all sound mods and their scripts right into the "!Custom_Sounds" folder and add just "!Custom_Sounds" to the gameinfo.txt.
+BUT THIS IS NOT RECCOMENDED, UNINSTALLING UNWANTED MODS WILL BE VERY ANNOYING!
+
+//-------
+If you need to create manual soundcaches for each mod, use the following console command ingame:
+snd_buildsoundcachefordirectory ../!Custom_Sounds/X
+X being the name of the loose folder that contains your sound mod, such as:
+snd_buildsoundcachefordirectory ../!Custom_Sounds/My_Jukebox_Playlist
